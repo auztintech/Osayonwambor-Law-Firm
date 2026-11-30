@@ -29,7 +29,7 @@ const list = [
     focus: '58% 12%',
   },
   {
-    id: 'christopher-o',
+    id: 'okunbo',
     name: 'Christopher Okunbor',
     role: 'Associate',
     note: '',
