@@ -35,32 +35,32 @@ const list = [
     note: '',
   },
   {
-    id: 'Jennifer-a',
+    id: 'new2',
     name: 'Jennifer Agbontean',
     role: 'Associate',
     note: '',
   },
   {
-    id: 'omoh-asun',
-    name: 'Omeh-Asun Bridget',
+    id: 'bridget',
+    name: 'Omoh-Asun Bridget',
     role: 'Associate',
     note: '',
   },
   {
-    id: 'Gloria-u',
+    id: 'new1',
     name: 'Gloria Ugbodaga',
     role: 'Associate',
     note: '',
   },
   {
-    id: 'au-onwodi',
+    id: 'neww',
     name: 'Moses Aiwikhoe',
     role: 'Associate',
     note: '',
   },
   {
     id: 'oo-obaseki',
-    name: 'O.O. Okaseki',
+    name: 'O.O. Obaseki',
     role: 'Associate',
     note: '',
   },
@@ -68,6 +68,20 @@ const list = [
     id: 'omorege',
     name: 'U. P. Omorege',
     role: 'Associate',
+    note: '',
+    
+  },
+  {
+    id: 'new5',
+    name: 'Amaka Uyioghosa Onwodi',
+    role: 'Associate',
+    note: '',
+    
+  },
+   {
+    id: 'new3',
+    name: 'Divine-mercy Ogechukwu Ikhuoria',
+    role: 'Admin',
     note: '',
     
   },

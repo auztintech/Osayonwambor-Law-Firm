@@ -1,19 +1,23 @@
-import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
-import { partners } from '../data/partners'
-import { RevealHeading, SectionLabel, VIEW } from '../components/SectionHeading'
+import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import { partners } from "../data/partners";
+import {
+  RevealHeading,
+  SectionLabel,
+  VIEW,
+} from "../components/SectionHeading";
 
-const EASE = [0.22, 1, 0.36, 1]
+const EASE = [0.22, 1, 0.36, 1];
 
 const initials = (name) =>
   name
-    .replace(/^(Barr\.|Dr\.|Prof\.|Mr\.|Mrs\.|Ms\.)\s*/i, '')
+    .replace(/^(Barr\.|Dr\.|Prof\.|Mr\.|Mrs\.|Ms\.)\s*/i, "")
     .split(/\s+/)
     .filter((w) => /[a-z]/i.test(w))
     .map((w) => w[0])
     .slice(-2)
-    .join('')
-    .toUpperCase()
+    .join("")
+    .toUpperCase();
 
 function Monogram({ name }) {
   return (
@@ -21,17 +25,17 @@ function Monogram({ name }) {
       className="flex h-full w-full items-center justify-center"
       style={{
         backgroundImage: [
-          'radial-gradient(90% 70% at 85% 0%, rgba(244,165,60,0.28), transparent 60%)',
-          'repeating-linear-gradient(135deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 14px)',
-          'linear-gradient(165deg, #33201f, #8b4a3a)',
-        ].join(','),
+          "radial-gradient(90% 70% at 85% 0%, rgba(244,165,60,0.28), transparent 60%)",
+          "repeating-linear-gradient(135deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 14px)",
+          "linear-gradient(165deg, #33201f, #8b4a3a)",
+        ].join(","),
       }}
     >
       <span className="grid h-[42%] aspect-square place-items-center rounded-full border border-white/30 font-display text-[clamp(26px,3.4vw,64px)] font-semibold tracking-wide text-white/90">
         {initials(name)}
       </span>
     </div>
-  )
+  );
 }
 
 export function PartnerCard({ partner, index }) {
@@ -49,7 +53,7 @@ export function PartnerCard({ partner, index }) {
             src={partner.photo}
             alt={`${partner.name}, ${partner.role}`}
             loading="lazy"
-            style={{ objectPosition: partner.focus || 'center top' }}
+            style={{ objectPosition: partner.focus || "center top" }}
             className="h-full w-full object-cover grayscale-[35%] transition-all duration-[900ms] ease-out group-hover:scale-105 group-hover:grayscale-0"
           />
         ) : (
@@ -62,14 +66,20 @@ export function PartnerCard({ partner, index }) {
       </div>
 
       <div className="mt-5">
-        <h3 className="text-[clamp(17px,1.5vw,28px)] font-semibold leading-tight text-ink">{partner.name}</h3>
+        <h3 className="text-[clamp(17px,1.5vw,28px)] font-semibold leading-tight text-ink">
+          {partner.name}
+        </h3>
         <p className="mt-1.5 font-display text-[clamp(14px,0.95vw,18px)] font-semibold uppercase tracking-[0.16em] text-clay">
           {partner.role}
         </p>
-        {partner.note && <p className="mt-1 text-[13px] text-[#77797f] sm:text-[15px]">{partner.note}</p>}
+        {partner.note && (
+          <p className="mt-1 text-[13px] text-[#77797f] sm:text-[15px]">
+            {partner.note}
+          </p>
+        )}
       </div>
     </motion.article>
-  )
+  );
 }
 
 /**
@@ -91,8 +101,8 @@ export default function PartnersSection({ intro = true, showLink = true }) {
         )}
 
         <div
-          className={`grid grid-cols-2 gap-x-[clamp(14px,2vw,40px)] gap-y-10 lg:grid-cols-4 lg:gap-y-12 ${
-            intro ? 'mt-[clamp(36px,4.4vw,84px)]' : ''
+          className={`grid grid-cols-1 gap-x-[clamp(14px,2vw,40px)] gap-y-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-y-12 ${
+            intro ? "mt-[clamp(36px,4.4vw,84px)]" : ""
           }`}
         >
           {partners.map((p, i) => (
@@ -121,5 +131,5 @@ export default function PartnersSection({ intro = true, showLink = true }) {
         )}
       </div>
     </section>
-  )
+  );
 }
