@@ -31,5 +31,5 @@ export const appointmentConfig = {
   monthsAhead: 12,
 
   // Requests are sent by WhatsApp or email. Number in international format, no + or spaces.
-  whatsappNumber: '2348067710016',
+  whatsappNumber: '2348023335488',
 }
