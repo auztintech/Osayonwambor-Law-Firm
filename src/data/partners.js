@@ -59,7 +59,7 @@ const list = [
     note: '',
   },
   {
-    id: 'oo-obaseki',
+    id: 'obaseki',
     name: 'O.O. Obaseki (Esq.)',
     role: 'Associate',
     note: '',
