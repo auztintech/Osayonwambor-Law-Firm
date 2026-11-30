@@ -35,32 +35,33 @@ const list = [
     note: '',
   },
   {
-    id: 'new1',
-    name: 'Gloria Ugbodaga (Esq.)',
-    role: 'Associate',
-    note: '',
-  },
-  {
     id: 'bridget',
     name: 'Omoh-Asun Bridget (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
-    id: 'new2',
+    id: 'new1',
     name: 'Jennifer Agbontean (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
-    id: 'neww',
-    name: 'Moses Aiwikhoe (Esq.)',
+    id: 'new2',
+    name: 'Gloria Ugbodaga (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
-    id: 'obaseki',
-    name: 'O.O. Obaseki (Esq.)',
+    id: 'new5',
+    name: 'Amaka Uyioghosa Onwodi (Esq.)',
+    role: 'Associate',
+    note: '',
+    
+  },
+  {
+    id: 'neww',
+    name: 'Moses Aiwikhoe (Esq.)',
     role: 'Associate',
     note: '',
   },
@@ -72,15 +73,16 @@ const list = [
     
   },
   {
-    id: 'new5',
-    name: 'Amaka Uyioghosa Onwodi (Esq.)',
+    id: 'obaseki',
+    name: 'O.O. Obaseki (Esq.)',
     role: 'Associate',
     note: '',
-    
   },
+  
+  
    {
     id: 'new3',
-    name: 'Divine-mercy Ogechukwu Ikhuoria',
+    name: 'Divine-mercy Ogechi Ikhuoria',
     role: 'Admin',
     note: '',
     
