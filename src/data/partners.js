@@ -35,8 +35,8 @@ const list = [
     note: '',
   },
   {
-    id: 'new2',
-    name: 'Jennifer Agbontean',
+    id: 'new1',
+    name: 'Gloria Ugbodaga',
     role: 'Associate',
     note: '',
   },
@@ -47,8 +47,8 @@ const list = [
     note: '',
   },
   {
-    id: 'new1',
-    name: 'Gloria Ugbodaga',
+    id: 'new2',
+    name: 'Jennifer Agbontean',
     role: 'Associate',
     note: '',
   },
