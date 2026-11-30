@@ -1,17 +1,22 @@
-import { useRef } from 'react'
-import { Link } from 'react-router-dom'
-import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
-import heroImage from '../assets/hero.png'
-import { ArrowIcon } from '../components/icons'
+import { useRef } from "react";
+import { Link } from "react-router-dom";
+import {
+  motion,
+  useReducedMotion,
+  useScroll,
+  useTransform,
+} from "framer-motion";
+import heroImage from "../assets/hero.png";
+import { ArrowIcon } from "../components/icons";
 
-const EASE = [0.22, 1, 0.36, 1]
+const EASE = [0.22, 1, 0.36, 1];
 
 /** one line of the headline, masked so it slides up out of nowhere */
-function Line({ children, delay, className = '' }) {
+function Line({ children, delay, className = "" }) {
   return (
     <span className="block overflow-hidden pb-[0.06em]">
       <motion.span
-        initial={{ y: '110%' }}
+        initial={{ y: "110%" }}
         animate={{ y: 0 }}
         transition={{ duration: 0.9, delay, ease: EASE }}
         className={`block ${className}`}
@@ -19,22 +24,33 @@ function Line({ children, delay, className = '' }) {
         {children}
       </motion.span>
     </span>
-  )
+  );
 }
 
 const fadeUp = (delay) => ({
   initial: { opacity: 0, y: 28 },
   animate: { opacity: 1, y: 0 },
   transition: { duration: 0.8, delay, ease: EASE },
-})
+});
 
 export default function Hero() {
-  const ref = useRef(null)
-  const reduce = useReducedMotion()
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
-  const imageY = useTransform(scrollYProgress, [0, 1], ['0%', reduce ? '0%' : '5%'])
-  const textY = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : -70])
-  const textOpacity = useTransform(scrollYProgress, [0, 0.75, 1], [1, 1, reduce ? 1 : 0.25])
+  const ref = useRef(null);
+  const reduce = useReducedMotion();
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start start", "end start"],
+  });
+  const imageY = useTransform(
+    scrollYProgress,
+    [0, 1],
+    ["0%", reduce ? "0%" : "5%"],
+  );
+  const textY = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : -70]);
+  const textOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.75, 1],
+    [1, 1, reduce ? 1 : 0.25],
+  );
 
   return (
     <section
@@ -45,8 +61,8 @@ export default function Hero() {
       <div className="relative flex flex-col lg:min-h-[clamp(640px,53.6vw,1029px)] lg:flex-row lg:items-center">
         {/* ---------- photo ---------- */}
         <motion.div
-          initial={{ clipPath: 'inset(0 100% 0 0)' }}
-          animate={{ clipPath: 'inset(0 0% 0 0)' }}
+          initial={{ clipPath: "inset(0 100% 0 0)" }}
+          animate={{ clipPath: "inset(0 0% 0 0)" }}
           transition={{ duration: 1.3, ease: EASE }}
           className="relative h-[400px] w-full overflow-hidden sm:h-[520px] lg:absolute lg:inset-y-0 lg:left-0 lg:h-auto lg:w-[54%]"
         >
@@ -72,10 +88,10 @@ export default function Hero() {
         >
           <h1 className="font-display text-[clamp(38px,4.8vw,92px)] font-semibold uppercase leading-[1.07] tracking-[-0.005em]">
             <Line delay={0.5} className="text-clay">
-              For the love of
+              For Every Legal Need.
             </Line>
             <Line delay={0.65} className="text-gold">
-              Your family
+              For Every Stage of Life.
             </Line>
           </h1>
 
@@ -83,12 +99,19 @@ export default function Hero() {
             {...fadeUp(0.95)}
             className="mt-6 max-w-[34rem] text-[16px] leading-[2.05] text-[#55575e] sm:text-[18px] lg:mt-[clamp(20px,3.2vw,62px)] lg:text-[clamp(15px,1.25vw,24px)] lg:leading-[2.25] 2xl:max-w-[775px]"
           >
-            We are trusted advisers who help you make the very best personal, financial, legal, and
-            business decisions for your family throughout your lifetime, and we are there to guide
-            your loved ones when you can&rsquo;t be.
+            We are trusted legal advisers committed to protecting your rights,
+            advancing your interests, and providing practical solutions to your
+            legal, personal, corporate, and business challenges. From dispute
+            resolution and litigation to corporate and commercial law, property,
+            family law, and other areas of legal practice, we deliver strategic
+            legal guidance and dedicated representation at every stage. Whatever
+            your legal needs, we are here to stand by you.
           </motion.p>
 
-          <motion.div {...fadeUp(1.1)} className="mt-6 lg:mt-[clamp(20px,2.8vw,54px)]">
+          <motion.div
+            {...fadeUp(1.1)}
+            className="mt-6 lg:mt-[clamp(20px,2.8vw,54px)]"
+          >
             <Link
               to="/what-we-do"
               className="group relative inline-block pb-3 font-display text-[17px] font-bold uppercase tracking-[0.1em] text-ink sm:text-[20px] lg:text-[clamp(17px,1.25vw,24px)]"
@@ -125,5 +148,5 @@ export default function Hero() {
         </div>
       </div>
     </section>
-  )
+  );
 }
