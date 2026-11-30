@@ -30,50 +30,50 @@ const list = [
   },
   {
     id: 'okunbo',
-    name: 'Christopher Okunbor',
+    name: 'Christopher Okunbor (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'new1',
-    name: 'Gloria Ugbodaga',
+    name: 'Gloria Ugbodaga (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'bridget',
-    name: 'Omoh-Asun Bridget',
+    name: 'Omoh-Asun Bridget (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'new2',
-    name: 'Jennifer Agbontean',
+    name: 'Jennifer Agbontean (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'neww',
-    name: 'Moses Aiwikhoe',
+    name: 'Moses Aiwikhoe (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'oo-obaseki',
-    name: 'O.O. Obaseki',
+    name: 'O.O. Obaseki (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'omorege',
-    name: 'U. P. Omorege',
+    name: 'U. P. Omorege (Esq.)',
     role: 'Associate',
     note: '',
     
   },
   {
     id: 'new5',
-    name: 'Amaka Uyioghosa Onwodi',
+    name: 'Amaka Uyioghosa Onwodi (Esq.)',
     role: 'Associate',
     note: '',
     
