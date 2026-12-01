@@ -10,7 +10,7 @@ const HEADING =
   'We are solicitors and notaries public of Nigeria, giving honest, practical legal counsel.'
 
 const PARAGRAPHS = [
-  'Osayomwanbor Law Chambers is a firm of legal practitioners based in Benin City, Edo State. We act for individuals, families and businesses, and we bring care, clear communication and real commitment to every matter we take on.',
+  'Osayomwanbor Law Chambers is a firm of legal practitioners based in Benin City, Edo State, Nigeria. We act for individuals, families and businesses, and we bring care, clear communication and real commitment to every matter we take on.',
   'We do not simply follow old routines. We question every step before we take it and ask whether it can be done better for our clients. We combine sound legal knowledge with a modern, practical approach to how our service is run, so that you always understand where you stand and what comes next.',
 ]
 

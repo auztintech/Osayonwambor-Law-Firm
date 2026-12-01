@@ -21,7 +21,7 @@ const photoFor = (id) =>
 const list = [
   {
     id: 'a-osayomwanbor',
-    name: 'Barr. A. Osayomwanbor',
+    name: 'A. Osayomwanbor (Esq.)',
     role: 'Principal Partner',
     note: 'Solicitor & Notary Public',
     // the hero photograph is used until a dedicated portrait is added
@@ -30,44 +30,44 @@ const list = [
   },
   {
     id: 'okunbo',
-    name: 'Christopher Okunbor (Esq.)',
+    name: 'C. U. Okunbor (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'bridget',
-    name: 'Omoh-Asun Bridget (Esq.)',
+    name: ' B. O. Omoh-Asun (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'new1',
-    name: 'Jennifer Agbontean (Esq.)',
+    name: 'J. Agbontean (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'new2',
-    name: 'Gloria Ugbodaga (Esq.)',
+    name: 'G. Ugbodaga-Okoli (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'new5',
-    name: 'Amaka Uyioghosa Onwodi (Esq.)',
+    name: 'A. U. Onwodi (Esq.)',
     role: 'Associate',
     note: '',
     
   },
   {
     id: 'neww',
-    name: 'Moses Aiwikhoe (Esq.)',
+    name: 'M. Aiwekhoe (Esq.)',
     role: 'Associate',
     note: '',
   },
   {
     id: 'omorege',
-    name: 'U. P. Omorege (Esq.)',
+    name: 'U. P. Omoregie (Esq.)',
     role: 'Associate',
     note: '',
     
