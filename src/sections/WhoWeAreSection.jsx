@@ -1,6 +1,5 @@
-import { useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
+import { motion } from 'framer-motion'
 import portrait from '../assets/who-we-are.png'
 
 const EASE = [0.22, 1, 0.36, 1]
@@ -36,7 +35,7 @@ function RevealHeading({ text }) {
             }}
           >
             {w}
-            {i < words.length - 1 ? ' ' : ''}
+            {i < words.length - 1 ? '\u00A0' : ''}
           </motion.span>
         </span>
       ))}
@@ -50,14 +49,6 @@ function RevealHeading({ text }) {
  * @param signature optional image URL of a handwritten signature
  */
 export default function WhoWeAreSection({ showLink = true, signature }) {
-  const photoRef = useRef(null)
-  const reduce = useReducedMotion()
-  const { scrollYProgress } = useScroll({
-    target: photoRef,
-    offset: ['start end', 'end start'],
-  })
-  const imgY = useTransform(scrollYProgress, [0, 1], ['-4%', reduce ? '-4%' : '4%'])
-
   return (
     <section id="who-we-are" className="bg-white pb-16 pt-6 sm:pb-24 lg:pb-[clamp(90px,7.8vw,150px)]">
       <div className="mx-auto max-w-[1920px] px-5 md:px-8 xl:px-12 2xl:px-32">
@@ -136,20 +127,18 @@ export default function WhoWeAreSection({ showLink = true, signature }) {
             )}
           </div>
 
-          {/* photo */}
+          {/* photo: shown whole, at its natural proportions */}
           <motion.div
-            ref={photoRef}
-            initial={{ clipPath: 'inset(100% 0 0 0)' }}
-            whileInView={{ clipPath: 'inset(0% 0 0 0)' }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
             viewport={{ once: true, margin: '0px 0px -8% 0px' }}
             transition={{ duration: 1.2, ease: EASE }}
-            className="relative aspect-[583/704] w-full overflow-hidden bg-[#f1f5f4] sm:max-w-[520px] lg:max-w-none lg:self-start"
+            className="w-full sm:max-w-[520px] lg:max-w-none lg:self-start"
           >
-            <motion.img
+            <img
               src={portrait}
               alt="The principal of Osayomwanbor Law Chambers"
-              style={{ y: imgY }}
-              className="absolute inset-x-0 -top-[5%] h-[110%] w-full object-cover"
+              className="block h-auto w-full"
               loading="lazy"
             />
           </motion.div>
