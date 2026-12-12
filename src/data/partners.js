@@ -36,7 +36,7 @@ const list = [
   },
   {
     id: 'bridget',
-    name: ' B. O. Omoh-Asun (Esq.)',
+    name: ' O. B. Omoh-Asun (Esq.)',
     role: 'Associate',
     note: '',
   },
